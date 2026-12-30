@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy<2
+openpyxl
+xlsxwriter
+reportlab
+arabic-reshaper
+python-bidi
+python-dotenv
+pyarrow<26
